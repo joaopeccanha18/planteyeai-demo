@@ -10,6 +10,14 @@ O PlantEyeAI ajuda técnicos de campo a avaliar eucaliptos e a reconhecer planta
 
 </div>
 
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/planteyeai-demo/main/imagens/titulo-entrar-escuro.svg" /><img src="./imagens/titulo-entrar-claro.svg" alt="Como entrar" /></picture></h3>
+
+<div align="center">
+
+A demonstração está no ar em [**dttiplanteye.vercel.app**](https://dttiplanteye.vercel.app), no computador ou no celular, sem cadastro.<br/>Escolha uma das três imagens e toque no botão verde para ver o relatório. As imagens, as análises e os registos são exemplos, e nada é enviado.
+
+</div>
+
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopeccanha18/planteyeai-demo/main/imagens/titulo-funcoes-escuro.svg" /><img src="./imagens/titulo-funcoes-claro.svg" alt="O que faz" /></picture></h3>
 
 <div align="center">
